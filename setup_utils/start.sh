@@ -34,4 +34,6 @@ fi
 
 source ~/.bashrc
 
+/app/setup_utils/init_db.sh
+
 /usr/bin/supervisord -c "/etc/supervisord.conf"
